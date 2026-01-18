@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html class="light" lang="tr">
+<html lang="tr">
 
 <head>
     <meta charset="utf-8" />
@@ -52,25 +52,33 @@
             <div class="flex h-16 items-center justify-between">
                 <div class="flex items-center gap-2">
                     <div class="flex items-center justify-center size-14 rounded bg-none text-white">
-                            <img src="logo.png.png" class="max-w-[100px]">
-                       
+                        <img id="mainLogo" src="/img/logo-light.png" class="max-w-[100px]" alt="AFM Logo">
+
+
                     </div>
                 </div>
                 <nav class="hidden md:flex items-center gap-8">
-                    <a class="text-sm font-semibold  text-[#111318] hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                    <a class="text-sm font-semibold  text-[#111318] hover:text-primary transition-colors dark:text-gray-200 dark:hover:text-primary"
                         href="index.html">Anasayfa</a>
                     <a class="text-sm font-medium text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
                         href="hakkimizda.html">Hakkımızda</a>
                     <a class="text-sm font-medium  text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
                         href="faaliyet.html">Faaliyet Alanları</a>
-                        <a class="text-sm font-medium  text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                    <a class="text-sm font-medium  text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
                         href="kariyer.html">Kariyer</a>
-                    <a class="text-sm font-medium text-gray-600 hover:text-primary transition-colors dark:text-gray-200 dark:hover:text-primary"
+                    <a class="text-sm font-medium text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
                         href="team.html">Ekibimiz</a>
                     <a class="text-sm font-medium text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
                         href="iletisim.html">İletişim</a>
                 </nav>
                 <div class="flex items-center">
+                    <button id="theme-toggle" class="ml-2 p-2 rounded-lg border border-gray-200 dark:border-gray-700 
+           text-gray-600 dark:text-gray-300 
+           hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                        <span id="theme-icon" class="material-symbols-outlined text-[20px]">
+                            dark_mode
+                        </span>
+                    </button>
 
                     <button id="menu-toggle" class="ml-4 md:hidden p-2 text-gray-600 dark:text-gray-300">
                         <span class="material-symbols-outlined">menu</span>
@@ -86,7 +94,7 @@
     <div id="mobile-menu"
         class="fixed top-0 right-0 h-full w-3/4 max-w-sm bg-white dark:bg-background-dark z-[70] shadow-2xl p-6 flex flex-col">
         <div class="flex justify-between items-center mb-8">
-            <img src="logo.png.png" class="h-8" alt="Logo">
+            <img src="img/logo-dark.png" id="mobileLogo" class="h-8" alt="Logo">
             <button id="menu-close" class="p-2 text-gray-600 dark:text-gray-300">
                 <span class="material-symbols-outlined">close</span>
             </button>
@@ -98,7 +106,7 @@
                 href="hakkimizda.html">Hakkımızda</a>
             <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
                 href="faaliyet.html">Faaliyet Alanları</a>
-                <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
+            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
                 href="kariyer.html">Kariyer</a>
             <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2 "
                 href="team.html">Ekibimiz</a>
@@ -108,277 +116,377 @@
     </div>
 
     <!-- HERO -->
-     <section class="bg-gradient-to-b from-slate-50 to-white flex-grow flex items-center border-b border-gray-100 relative overflow-hidden">
-    
-    <div class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-[800px] h-[800px] bg-blue-100/40 rounded-full blur-3xl -z-10"></div>
+    <section
+        class="bg-gradient-to-b from-slate-50 to-white dark:from-slate-900 dark:to-slate-950 flex-grow flex items-center  relative overflow-hidden">
 
-    <div class="max-w-[1220px] mx-auto px-6 grid lg:grid-cols-2 pt-10 pb-10 gap-16 items-center min-h-[calc(100vh-6rem)]">
+        <div
+            class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-[800px] h-[800px] bg-blue-100/40 rounded-full blur-3xl -z-10">
+        </div>
 
-        <div class="space-y-8 relative z-10">
-            
-            <div class="inline-flex items-center gap-2 px-3 py-1 bg-blue-50 border border-blue-100 rounded-lg text-blue-700 text-xs font-bold tracking-wider uppercase">
-                <span class="w-2 h-2 bg-blue-600 rounded-full animate-pulse"></span>
-                Geleceğin Teknolojisi Bugün Burada
+        <div
+            class="max-w-[1220px] mx-auto px-6 grid lg:grid-cols-2 pt-10 pb-10 gap-16 items-center min-h-[calc(100vh-6rem)]">
+
+            <div class="space-y-8 relative z-10">
+
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 bg-blue-50 border border-blue-100 rounded-lg text-blue-700 text-xs font-bold tracking-wider uppercase">
+                    <span class="w-2 h-2 bg-blue-600 rounded-full animate-pulse"></span>
+                    Geleceğin Teknolojisi Bugün Burada
+                </div>
+
+                <h1 class="text-5xl lg:text-7xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.1]">
+                    Şehri <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Yeniden</span>
+                    <br>
+                    Keşfedin.
+                </h1>
+
+                <p class="text-lg text-slate-600 dark:text-white max-w-lg leading-relaxed">
+                    AFM, yüksek menzilli elektrikli araç teknolojilerini yapay zeka destekli güvenlik sistemleriyle
+                    birleştiriyor. Daha az enerji, daha fazla yol.
+                </p>
+
+                <ul class="space-y-3">
+                    <li class="flex items-center gap-3 text-slate-700 dark:text-white font-medium">
+                        <div class="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center text-green-600">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                        </div>
+                        %100 Çevre Dostu ve Sıfır Emisyon
+                    </li>
+                    <li class="flex items-center gap-3 text-slate-700 dark:text-white font-medium">
+                        <div class="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center text-green-600">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                        </div>
+                        Yapay Zeka Destekli Otonom Sürüş
+                    </li>
+                    <li class="flex items-center gap-3 text-slate-700 dark:text-white font-medium">
+                        <div class="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center text-green-600">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                        </div>
+                        2 Yıl Batarya ve Performans Garantisi
+                    </li>
+                </ul>
+
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="iletisim.html"
+                        class="h-14 px-8 flex items-center justify-center bg-slate-900 text-white font-bold rounded-full hover:bg-slate-800 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                        Hemen Başlayın
+                    </a>
+                    <a href="hakkimizda.html"
+                        class="h-14 px-8 flex items-center justify-center bg-white text-slate-700 border border-slate-200 font-bold rounded-full hover:border-blue-500 hover:text-blue-600 transition-all duration-300 group">
+                        <span class="mr-2">Tanıtım Filmi</span>
+                        <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z">
+                            </path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </a>
+                </div>
+
+
             </div>
 
-            <h1 class="text-5xl lg:text-7xl font-extrabold tracking-tight text-slate-900 leading-[1.1]">
-                Şehri <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Yeniden</span> <br>
-                Keşfedin.
-            </h1>
+            <div class="relative">
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl bg-gray-100 border-4 border-white z-10">
+                    <img src="/img/bg-banner.png" alt="AFM Elektrikli Araç"
+                        class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700">
+                </div>
 
-            <p class="text-lg text-slate-600 max-w-lg leading-relaxed">
-                AFM, yüksek menzilli elektrikli araç teknolojilerini yapay zeka destekli güvenlik sistemleriyle birleştiriyor. Daha az enerji, daha fazla yol.
+                <div
+                    class="absolute -bottom-6 -left-6 z-20 bg-white p-5 rounded-xl shadow-[0_20px_50px_rgba(0,0,0,0.15)] border border-slate-100 animate-bounce-slow hidden md:block">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-600 flex items-center justify-center text-white">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-slate-900">85 KM</div>
+                            <div class="text-xs text-slate-500 font-semibold uppercase">Tek Şarj Menzili</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="absolute -top-10 -right-10 w-32 h-32 opacity-20"
+                    style="background-image: radial-gradient(#444 2px, transparent 2px); background-size: 16px 16px;">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <style>
+        @keyframes bounce-slow {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .animate-bounce-slow {
+            animation: bounce-slow 3s infinite ease-in-out;
+        }
+    </style>
+    <section class="bg-blue-900 py-16 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]">
+        </div>
+
+        <div class="max-w-[1220px] mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-blue-800/50">
+                <div class="p-4">
+                    <div class="text-4xl lg:text-5xl font-bold text-blue-400 mb-2">5+</div>
+                    <div class="text-sm uppercase tracking-wider opacity-80">Yıllık Tecrübe</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-4xl lg:text-5xl font-bold text-blue-400 mb-2">85</div>
+                    <div class="text-sm uppercase tracking-wider opacity-80">Tamamlanan Proje</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-4xl lg:text-5xl font-bold text-blue-400 mb-2">12</div>
+                    <div class="text-sm uppercase tracking-wider opacity-80">Global Ödül</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-4xl lg:text-5xl font-bold text-blue-400 mb-2">%100</div>
+                    <div class="text-sm uppercase tracking-wider opacity-80">Müşteri Memnuniyeti</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white dark:bg-slate-900">
+        <div class="max-w-[1220px] mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">Teknolojimiz</h2>
+                <h3 class="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white">Geleceği Şekillendiren Çözümler</h3>
+                <p class="mt-4 text-slate-600 dark:text-white">Sıradan bir ulaşım aracı değil, yapay zeka ile düşünen ve çevreyle dost
+                    teknolojiler üretiyoruz.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <div
+                    class="group p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:border-blue-200 hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div
+                        class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Yüksek Performans</h4>
+                    <p class="text-slate-600 leading-relaxed">Gelişmiş motor teknolojisi ile enerji kaybını minimize
+                        ederek maksimum tork ve menzil sağlıyoruz.</p>
+                </div>
+
+                <div
+                    class="group p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:border-blue-200 hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div
+                        class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Güvenlik ve Otonom</h4>
+                    <p class="text-slate-600 leading-relaxed">360 derece sensörler ve AI destekli sürüş asistanları ile
+                        hem sürücü hem yaya güvenliği önceliğimiz.</p>
+                </div>
+
+                <div
+                    class="group p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:border-blue-200 hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div
+                        class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Çevre Dostu</h4>
+                    <p class="text-slate-600 leading-relaxed">Sıfır emisyon hedefiyle üretilen bataryalarımız, geri
+                        dönüştürülebilir materyallerden oluşur.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-gray-50  dark:bg-slate-900">
+        <div class="max-w-[1220px] mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2 ">Basında Biz</h2>
+                    <h3 class="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white">Son Gelişmeler</h3>
+                </div>
+                <a href="blog.html"
+                    class="hidden md:flex items-center gap-2 text-slate-600 font-semibold hover:text-blue-600 transition-colors dark:text-white">
+                    Tümünü Gör
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd"
+                            d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z"
+                            clip-rule="evenodd" />
+                    </svg>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <article
+                    class="bg-white rounded-xl shadow-md overflow-hidden group hover:shadow-2xl transition-all duration-300">
+                    <a href="haber-detay-1.html" class="block relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                            alt="Yeni Batarya Teknolojisi"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div
+                            class="absolute top-4 left-4 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                            TEKNOLOJİ
+                        </div>
+                    </a>
+                    <div class="p-6">
+                        <div class="text-slate-400 text-sm mb-3 flex items-center gap-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            18 Ocak 2026
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-600 transition-colors">
+                            <a href="haber-detay-1.html">Yeni Nesil Lityum-İyon Batarya Tesisimiz Açıldı</a>
+                        </h3>
+                        <p class="text-slate-600 text-sm line-clamp-3 mb-4">
+                            AFM Teknoloji olarak %100 yerli sermaye ile kurduğumuz yeni batarya üretim tesisi,
+                            Avrupa'nın en büyük enerji depolama merkezi olmaya aday.
+                        </p>
+                        <a href="haber-detay-1.html"
+                            class="inline-flex items-center text-blue-600 font-bold hover:underline">
+                            Haberi Oku &rarr;
+                        </a>
+                    </div>
+                </article>
+
+                <article
+                    class="bg-white rounded-xl shadow-md overflow-hidden group hover:shadow-2xl transition-all duration-300">
+                    <a href="haber-detay-2.html" class="block relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                            alt="Yazılım Ekibi"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div
+                            class="absolute top-4 left-4 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                            KARİYER
+                        </div>
+                    </a>
+                    <div class="p-6">
+                        <div class="text-slate-400 text-sm mb-3 flex items-center gap-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            10 Ocak 2026
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-600 transition-colors">
+                            <a href="haber-detay-2.html">Global Yazılım Ekibimizi Büyütüyoruz</a>
+                        </h3>
+                        <p class="text-slate-600 text-sm line-clamp-3 mb-4">
+                            İstanbul ve Berlin ofislerimizde görevlendirilmek üzere yapay zeka ve otonom sürüş
+                            mühendisleri arıyoruz. Geleceği birlikte kodlayalım.
+                        </p>
+                        <a href="haber-detay-2.html"
+                            class="inline-flex items-center text-blue-600 font-bold hover:underline">
+                            Haberi Oku &rarr;
+                        </a>
+                    </div>
+                </article>
+
+                <article
+                    class="bg-white rounded-xl shadow-md overflow-hidden group hover:shadow-2xl transition-all duration-300">
+                    <a href="haber-detay-3.html" class="block relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1558449031-436956dc8c6e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                            alt="Tasarım Ödülü"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                        <div
+                            class="absolute top-4 left-4 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                            BAŞARI
+                        </div>
+                    </a>
+                    <div class="p-6">
+                        <div class="text-slate-400 text-sm mb-3 flex items-center gap-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            05 Ocak 2026
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-600 transition-colors">
+                            <a href="haber-detay-3.html">Yılın En İnovatif Ulaşım Girişimi Ödülü</a>
+                        </h3>
+                        <p class="text-slate-600 text-sm line-clamp-3 mb-4">
+                            TechSummit 2025 kapsamında düzenlenen ödül töreninde, geliştirdiğimiz "Şehir İçi
+                            Mikromobilite" projesi birincilik ödülüne layık görüldü.
+                        </p>
+                        <a href="haber-detay-3.html"
+                            class="inline-flex items-center text-blue-600 font-bold hover:underline">
+                            Haberi Oku &rarr;
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="mt-10 text-center md:hidden">
+                <a href="blog.html"
+                    class="inline-block px-6 py-3 border border-gray-300 rounded-full text-slate-700 font-semibold hover:bg-slate-50">
+                    Tüm Haberleri Gör
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-blue-700"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-blue-900 to-blue-600 opacity-90"></div>
+        <div
+            class="absolute top-0 left-0 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-white opacity-10 rounded-full blur-3xl">
+        </div>
+        <div
+            class="absolute bottom-0 right-0 translate-x-1/3 translate-y-1/3 w-96 h-96 bg-purple-500 opacity-20 rounded-full blur-3xl">
+        </div>
+
+        <div class="max-w-4xl mx-auto px-6 relative z-10 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">Geleceğe Birlikte Yol Alalım</h2>
+            <p class="text-blue-100 text-lg md:text-xl mb-10 max-w-2xl mx-auto">
+                Projeleriniz için en uygun elektrikli araç çözümlerini ve yazılım altyapısını birlikte planlayalım.
             </p>
-
-            <ul class="space-y-3">
-                <li class="flex items-center gap-3 text-slate-700 font-medium">
-                    <div class="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center text-green-600">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
-                    </div>
-                    %100 Çevre Dostu ve Sıfır Emisyon
-                </li>
-                <li class="flex items-center gap-3 text-slate-700 font-medium">
-                    <div class="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center text-green-600">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
-                    </div>
-                    Yapay Zeka Destekli Otonom Sürüş
-                </li>
-                <li class="flex items-center gap-3 text-slate-700 font-medium">
-                    <div class="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center text-green-600">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
-                    </div>
-                    2 Yıl Batarya ve Performans Garantisi
-                </li>
-            </ul>
-
-            <div class="flex flex-wrap gap-4 pt-4">
-                <a href="iletisim.html" class="h-14 px-8 flex items-center justify-center bg-slate-900 text-white font-bold rounded-full hover:bg-slate-800 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
-                    Hemen Başlayın
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="iletisim.html"
+                    class="px-8 py-4 bg-white text-blue-700 font-bold rounded-full hover:bg-gray-100 hover:shadow-lg transition-all transform hover:-translate-y-1">
+                    Bizimle İletişime Geçin
                 </a>
-                <a href="hakkimizda.html" class="h-14 px-8 flex items-center justify-center bg-white text-slate-700 border border-slate-200 font-bold rounded-full hover:border-blue-500 hover:text-blue-600 transition-all duration-300 group">
-                    <span class="mr-2">Tanıtım Filmi</span> 
-                    <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                <a href="urunler.html"
+                    class="px-8 py-4 border border-blue-300 text-white font-bold rounded-full hover:bg-blue-800 transition-all">
+                    Ürün Kataloğunu İndir
                 </a>
             </div>
-
-           
         </div>
-
-        <div class="relative">
-            <div class="relative rounded-3xl overflow-hidden shadow-2xl bg-gray-100 border-4 border-white z-10">
-                <img src="tasarım2.png" alt="AFM Elektrikli Araç" class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700">
-            </div>
-
-            <div class="absolute -bottom-6 -left-6 z-20 bg-white p-5 rounded-xl shadow-[0_20px_50px_rgba(0,0,0,0.15)] border border-slate-100 animate-bounce-slow hidden md:block">
-                <div class="flex items-center gap-4">
-                    <div class="w-12 h-12 rounded-full bg-blue-600 flex items-center justify-center text-white">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                    </div>
-                    <div>
-                        <div class="text-2xl font-bold text-slate-900">85 KM</div>
-                        <div class="text-xs text-slate-500 font-semibold uppercase">Tek Şarj Menzili</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="absolute -top-10 -right-10 w-32 h-32 opacity-20" style="background-image: radial-gradient(#444 2px, transparent 2px); background-size: 16px 16px;"></div>
-        </div>
-
-    </div>
-</section>
-
-<style>
-    @keyframes bounce-slow {
-        0%, 100% { transform: translateY(0); }
-        50% { transform: translateY(-10px); }
-    }
-    .animate-bounce-slow {
-        animation: bounce-slow 3s infinite ease-in-out;
-    }
-</style>
-  <section class="bg-blue-900 py-16 text-white relative overflow-hidden">
-    <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
-    
-    <div class="max-w-[1220px] mx-auto px-6 relative z-10">
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-blue-800/50">
-            <div class="p-4">
-                <div class="text-4xl lg:text-5xl font-bold text-blue-400 mb-2">5+</div>
-                <div class="text-sm uppercase tracking-wider opacity-80">Yıllık Tecrübe</div>
-            </div>
-            <div class="p-4">
-                <div class="text-4xl lg:text-5xl font-bold text-blue-400 mb-2">85</div>
-                <div class="text-sm uppercase tracking-wider opacity-80">Tamamlanan Proje</div>
-            </div>
-            <div class="p-4">
-                <div class="text-4xl lg:text-5xl font-bold text-blue-400 mb-2">12</div>
-                <div class="text-sm uppercase tracking-wider opacity-80">Global Ödül</div>
-            </div>
-            <div class="p-4">
-                <div class="text-4xl lg:text-5xl font-bold text-blue-400 mb-2">%100</div>
-                <div class="text-sm uppercase tracking-wider opacity-80">Müşteri Memnuniyeti</div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="py-24 bg-white">
-    <div class="max-w-[1220px] mx-auto px-6">
-        <div class="text-center max-w-2xl mx-auto mb-16">
-            <h2 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">Teknolojimiz</h2>
-            <h3 class="text-3xl md:text-4xl font-extrabold text-slate-900">Geleceği Şekillendiren Çözümler</h3>
-            <p class="mt-4 text-slate-600">Sıradan bir ulaşım aracı değil, yapay zeka ile düşünen ve çevreyle dost teknolojiler üretiyoruz.</p>
-        </div>
-
-        <div class="grid md:grid-cols-3 gap-10">
-            <div class="group p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:border-blue-200 hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
-                <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
-                </div>
-                <h4 class="text-xl font-bold text-slate-900 mb-3">Yüksek Performans</h4>
-                <p class="text-slate-600 leading-relaxed">Gelişmiş motor teknolojisi ile enerji kaybını minimize ederek maksimum tork ve menzil sağlıyoruz.</p>
-            </div>
-
-            <div class="group p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:border-blue-200 hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
-                <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
-                   <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                </div>
-                <h4 class="text-xl font-bold text-slate-900 mb-3">Güvenlik ve Otonom</h4>
-                <p class="text-slate-600 leading-relaxed">360 derece sensörler ve AI destekli sürüş asistanları ile hem sürücü hem yaya güvenliği önceliğimiz.</p>
-            </div>
-
-            <div class="group p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:border-blue-200 hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
-                <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064" /></svg>
-                </div>
-                <h4 class="text-xl font-bold text-slate-900 mb-3">Çevre Dostu</h4>
-                <p class="text-slate-600 leading-relaxed">Sıfır emisyon hedefiyle üretilen bataryalarımız, geri dönüştürülebilir materyallerden oluşur.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="py-24 bg-gray-50 border-t border-gray-200">
-    <div class="max-w-[1220px] mx-auto px-6">
-        <div class="flex justify-between items-end mb-12">
-            <div>
-                <h2 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2">Basında Biz</h2>
-                <h3 class="text-3xl md:text-4xl font-extrabold text-slate-900">Son Gelişmeler</h3>
-            </div>
-            <a href="blog.html" class="hidden md:flex items-center gap-2 text-slate-600 font-semibold hover:text-blue-600 transition-colors">
-                Tümünü Gör 
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd" /></svg>
-            </a>
-        </div>
-
-        <div class="grid md:grid-cols-3 gap-8">
-            <article class="bg-white rounded-xl shadow-md overflow-hidden group hover:shadow-2xl transition-all duration-300">
-                <a href="haber-detay-1.html" class="block relative overflow-hidden h-64">
-                    <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
-                         alt="Yeni Batarya Teknolojisi" 
-                         class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
-                    <div class="absolute top-4 left-4 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">
-                        TEKNOLOJİ
-                    </div>
-                </a>
-                <div class="p-6">
-                    <div class="text-slate-400 text-sm mb-3 flex items-center gap-2">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                        18 Ocak 2026
-                    </div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-600 transition-colors">
-                        <a href="haber-detay-1.html">Yeni Nesil Lityum-İyon Batarya Tesisimiz Açıldı</a>
-                    </h3>
-                    <p class="text-slate-600 text-sm line-clamp-3 mb-4">
-                        AFM Teknoloji olarak %100 yerli sermaye ile kurduğumuz yeni batarya üretim tesisi, Avrupa'nın en büyük enerji depolama merkezi olmaya aday.
-                    </p>
-                    <a href="haber-detay-1.html" class="inline-flex items-center text-blue-600 font-bold hover:underline">
-                        Haberi Oku &rarr;
-                    </a>
-                </div>
-            </article>
-
-            <article class="bg-white rounded-xl shadow-md overflow-hidden group hover:shadow-2xl transition-all duration-300">
-                <a href="haber-detay-2.html" class="block relative overflow-hidden h-64">
-                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
-                         alt="Yazılım Ekibi" 
-                         class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
-                     <div class="absolute top-4 left-4 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full">
-                        KARİYER
-                    </div>
-                </a>
-                <div class="p-6">
-                    <div class="text-slate-400 text-sm mb-3 flex items-center gap-2">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                        10 Ocak 2026
-                    </div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-600 transition-colors">
-                        <a href="haber-detay-2.html">Global Yazılım Ekibimizi Büyütüyoruz</a>
-                    </h3>
-                    <p class="text-slate-600 text-sm line-clamp-3 mb-4">
-                        İstanbul ve Berlin ofislerimizde görevlendirilmek üzere yapay zeka ve otonom sürüş mühendisleri arıyoruz. Geleceği birlikte kodlayalım.
-                    </p>
-                    <a href="haber-detay-2.html" class="inline-flex items-center text-blue-600 font-bold hover:underline">
-                        Haberi Oku &rarr;
-                    </a>
-                </div>
-            </article>
-
-            <article class="bg-white rounded-xl shadow-md overflow-hidden group hover:shadow-2xl transition-all duration-300">
-                <a href="haber-detay-3.html" class="block relative overflow-hidden h-64">
-                    <img src="https://images.unsplash.com/photo-1558449031-436956dc8c6e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
-                         alt="Tasarım Ödülü" 
-                         class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
-                     <div class="absolute top-4 left-4 bg-green-600 text-white text-xs font-bold px-3 py-1 rounded-full">
-                        BAŞARI
-                    </div>
-                </a>
-                <div class="p-6">
-                    <div class="text-slate-400 text-sm mb-3 flex items-center gap-2">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                        05 Ocak 2026
-                    </div>
-                    <h3 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-600 transition-colors">
-                        <a href="haber-detay-3.html">Yılın En İnovatif Ulaşım Girişimi Ödülü</a>
-                    </h3>
-                    <p class="text-slate-600 text-sm line-clamp-3 mb-4">
-                        TechSummit 2025 kapsamında düzenlenen ödül töreninde, geliştirdiğimiz "Şehir İçi Mikromobilite" projesi birincilik ödülüne layık görüldü.
-                    </p>
-                    <a href="haber-detay-3.html" class="inline-flex items-center text-blue-600 font-bold hover:underline">
-                        Haberi Oku &rarr;
-                    </a>
-                </div>
-            </article>
-        </div>
-        
-        <div class="mt-10 text-center md:hidden">
-             <a href="blog.html" class="inline-block px-6 py-3 border border-gray-300 rounded-full text-slate-700 font-semibold hover:bg-slate-50">
-                Tüm Haberleri Gör
-            </a>
-        </div>
-    </div>
-</section>
-
-<section class="py-20 relative overflow-hidden">
-    <div class="absolute inset-0 bg-blue-700"></div>
-    <div class="absolute inset-0 bg-gradient-to-r from-blue-900 to-blue-600 opacity-90"></div>
-    <div class="absolute top-0 left-0 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-white opacity-10 rounded-full blur-3xl"></div>
-    <div class="absolute bottom-0 right-0 translate-x-1/3 translate-y-1/3 w-96 h-96 bg-purple-500 opacity-20 rounded-full blur-3xl"></div>
-
-    <div class="max-w-4xl mx-auto px-6 relative z-10 text-center">
-        <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">Geleceğe Birlikte Yol Alalım</h2>
-        <p class="text-blue-100 text-lg md:text-xl mb-10 max-w-2xl mx-auto">
-            Projeleriniz için en uygun elektrikli araç çözümlerini ve yazılım altyapısını birlikte planlayalım.
-        </p>
-        <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="iletisim.html" class="px-8 py-4 bg-white text-blue-700 font-bold rounded-full hover:bg-gray-100 hover:shadow-lg transition-all transform hover:-translate-y-1">
-                Bizimle İletişime Geçin
-            </a>
-            <a href="urunler.html" class="px-8 py-4 border border-blue-300 text-white font-bold rounded-full hover:bg-blue-800 transition-all">
-                Ürün Kataloğunu İndir
-            </a>
-        </div>
-    </div>
-</section>
+    </section>
 
     <!-- FOOTER -->
     <footer class="bg-white dark:bg-background-dark border-t border-gray-100 dark:border-gray-800 pt-16 pb-8 mt-auto">
@@ -387,7 +495,7 @@
                 <div class="space-y-4">
                     <div class="flex items-center gap-2 mb-4">
                         <div class="flex items-center justify-center size-6 rounded bg-pnone text-white">
-                            <img src="logo.png" class="max-w-[100px] ml-2">
+                            <img id="miniLogo" src="img/mini-logo-dark.png" class="max-w-[100px] ml-2">
                         </div>
 
                     </div>
@@ -462,6 +570,51 @@
             </div>
         </div>
     </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const themeToggle = document.getElementById("theme-toggle");
+            const themeIcon = document.getElementById("theme-icon");
+            const htmlEl = document.documentElement;
+            const mainLogo = document.getElementById("mainLogo");
+            const miniLogo = document.getElementById("miniLogo");
+            const mobileLogo = document.getElementById("mobileLogo");
+
+            if (!themeToggle || !themeIcon || !mainLogo) return;
+
+            function setTheme(theme) {
+                if (theme === "dark") {
+                    htmlEl.classList.add("dark");
+                    themeIcon.textContent = "light_mode";
+                    localStorage.setItem("theme", "dark");
+                    mainLogo.src = "/img/logo-dark.png";
+                    miniLogo.src = "/img/mini-logo-dark.png";
+                    mobileLogo.src = "/img/logo-dark.png";
+                } else {
+                    htmlEl.classList.remove("dark");
+                    themeIcon.textContent = "dark_mode";
+                    localStorage.setItem("theme", "light");
+                    mainLogo.src = "/img/logo-light.png";
+                    miniLogo.src = "/img/mini-logo-light.png";
+                    mobileLogo.src = "/img/logo-light.png";
+                }
+            }
+
+            const savedTheme = localStorage.getItem("theme");
+
+            if (savedTheme) {
+                setTheme(savedTheme);
+            } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+                setTheme("dark");
+            }
+
+            themeToggle.addEventListener("click", () => {
+                const isDark = htmlEl.classList.contains("dark");
+                setTheme(isDark ? "light" : "dark");
+            });
+        });
+    </script>
+
+
 
     <script>
         const menuToggle = document.getElementById('menu-toggle');
@@ -479,6 +632,27 @@
         menuClose.addEventListener('click', toggleMenu);
         menuOverlay.addEventListener('click', toggleMenu);
     </script>
+
+    <style>
+        /* Fix: remove thin hairline that appears in dark mode / on hover due to subpixel rendering */
+        /* Targets the cards in the "Teknolojimiz" section and similar grouped elements */
+        .group {
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            -webkit-transform: translate3d(0, 0, 0);
+            transform: translate3d(0, 0, 0);
+            will-change: transform;
+            background-clip: padding-box;
+            outline: none;
+        }
+
+        /* Ensure focus/hover outlines don't produce stray hairlines */
+        .group:focus,
+        .group:focus-visible {
+            outline: none;
+            box-shadow: none;
+        }
+    </style>
 
 </body>
 

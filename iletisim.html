@@ -65,25 +65,33 @@
             <div class="flex h-16 items-center justify-between">
                 <div class="flex items-center gap-2">
                     <div class="flex items-center justify-center size-14 rounded bg-none text-white">
-                            <img src="logo.png.png" class="max-w-[100px]">
-                       
+                        <img id="mainLogo" src="/img/logo-light.png" class="max-w-[100px]" alt="AFM Logo">
+
+
                     </div>
                 </div>
                 <nav class="hidden md:flex items-center gap-8">
-                    <a class="text-sm font-medium text-gray-600  hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                    <a class="text-sm font-medium text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
                         href="index.html">Anasayfa</a>
                     <a class="text-sm font-medium text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
                         href="hakkimizda.html">Hakkımızda</a>
-                    <a class="text-sm font-medium  text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                    <a class="text-sm font-medium text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
                         href="faaliyet.html">Faaliyet Alanları</a>
-                        <a class="text-sm font-medium  text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                    <a class="text-sm font-medium  text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
                         href="kariyer.html">Kariyer</a>
-                    <a class="text-sm font-medium text-gray-600 hover:text-primary transition-colors dark:text-gray-200 dark:hover:text-primary"
+                    <a class="text-sm font-medium  text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
                         href="team.html">Ekibimiz</a>
-                    <a class="text-sm font-semibold text-[#111318] hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                    <a class="text-sm font-semibold text-[#111318] hover:text-primary transition-colors dark:text-gray-200 dark:hover:text-primary"
                         href="iletisim.html">İletişim</a>
                 </nav>
                 <div class="flex items-center">
+                    <button id="theme-toggle" class="ml-2 p-2 rounded-lg border border-gray-200 dark:border-gray-700 
+           text-gray-600 dark:text-gray-300 
+           hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                        <span id="theme-icon" class="material-symbols-outlined text-[20px]">
+                            dark_mode
+                        </span>
+                    </button>
 
                     <button id="menu-toggle" class="ml-4 md:hidden p-2 text-gray-600 dark:text-gray-300">
                         <span class="material-symbols-outlined">menu</span>
@@ -99,7 +107,7 @@
     <div id="mobile-menu"
         class="fixed top-0 right-0 h-full w-3/4 max-w-sm bg-white dark:bg-background-dark z-[70] shadow-2xl p-6 flex flex-col">
         <div class="flex justify-between items-center mb-8">
-            <img src="logo.png.png" class="h-8" alt="Logo">
+            <img src="img/logo-dark.png" id="mobileLogo" class="h-8" alt="Logo">
             <button id="menu-close" class="p-2 text-gray-600 dark:text-gray-300">
                 <span class="material-symbols-outlined">close</span>
             </button>
@@ -107,11 +115,11 @@
         <nav class="flex flex-col gap-4">
             <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2 "
                 href="index.html">Anasayfa</a>
-            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
+            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2 "
                 href="hakkimizda.html">Hakkımızda</a>
-            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
+            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2 "
                 href="faaliyet.html">Faaliyet Alanları</a>
-                <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
+            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
                 href="kariyer.html">Kariyer</a>
             <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2 "
                 href="team.html">Ekibimiz</a>
@@ -119,6 +127,7 @@
                 href="iletisim.html">İletişim</a>
         </nav>
     </div>
+
     <main class="flex flex-col min-h-screen">
         <div class="layout-container flex h-full grow flex-col">
             <div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center py-10">
@@ -274,13 +283,13 @@
         </div>
     </main>
     <!-- Footer -->
-   <footer class="bg-white dark:bg-background-dark border-t border-gray-100 dark:border-gray-800 pt-16 pb-8 mt-auto">
+     <footer class="bg-white dark:bg-background-dark border-t border-gray-100 dark:border-gray-800 pt-16 pb-8 mt-auto">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
                 <div class="space-y-4">
                     <div class="flex items-center gap-2 mb-4">
                         <div class="flex items-center justify-center size-6 rounded bg-pnone text-white">
-                            <img src="logo.png" class="max-w-[100px] ml-2">
+                            <img id="miniLogo" src="img/mini-logo-dark.png" class="max-w-[100px] ml-2">
                         </div>
 
                     </div>
@@ -356,7 +365,49 @@
         </div>
     </footer>
 
-    
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const themeToggle = document.getElementById("theme-toggle");
+            const themeIcon = document.getElementById("theme-icon");
+            const htmlEl = document.documentElement;
+            const mainLogo = document.getElementById("mainLogo");
+            const miniLogo = document.getElementById("miniLogo");
+            const mobileLogo = document.getElementById("mobileLogo");
+
+            if (!themeToggle || !themeIcon || !mainLogo) return;
+
+            function setTheme(theme) {
+                if (theme === "dark") {
+                    htmlEl.classList.add("dark");
+                    themeIcon.textContent = "light_mode";
+                    localStorage.setItem("theme", "dark");
+                    mainLogo.src = "/img/logo-dark.png";
+                    miniLogo.src = "/img/mini-logo-dark.png";
+                    mobileLogo.src = "/img/logo-dark.png";
+                } else {
+                    htmlEl.classList.remove("dark");
+                    themeIcon.textContent = "dark_mode";
+                    localStorage.setItem("theme", "light");
+                    mainLogo.src = "/img/logo-light.png";
+                    miniLogo.src = "/img/mini-logo-light.png";
+                    mobileLogo.src = "/img/logo-light.png";
+                }
+            }
+
+            const savedTheme = localStorage.getItem("theme");
+
+            if (savedTheme) {
+                setTheme(savedTheme);
+            } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+                setTheme("dark");
+            }
+
+            themeToggle.addEventListener("click", () => {
+                const isDark = htmlEl.classList.contains("dark");
+                setTheme(isDark ? "light" : "dark");
+            });
+        });
+    </script>
     <script>
         const menuToggle = document.getElementById('menu-toggle');
         const menuClose = document.getElementById('menu-close');
