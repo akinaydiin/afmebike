@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Haber Detay Görünümü</title>
+<!-- Google Fonts: Public Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1773cf",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                        "text-main": "#111418",
+                        "text-secondary": "#637588",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        /* Mobil menü geçiş animasyonu için yardımcı sınıflar */
+        #mobile-menu {
+            transition: transform 0.3s ease-in-out;
+            transform: translateX(100%);
+        }
+
+        #mobile-menu.active {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-main dark:text-white min-h-screen flex flex-col">
+<!-- Top Navigation -->
+<header
+        class="sticky top-0 z-50 w-full bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-100 dark:border-gray-800">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex h-16 items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <div class="flex items-center justify-center size-14 rounded bg-none text-white">
+                            <img src="logo.png.png" class="max-w-[100px]">
+                       
+                    </div>
+                </div>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-semibold  text-[#111318] hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                        href="index.html">Anasayfa</a>
+                    <a class="text-sm font-medium text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                        href="hakkimizda.html">Hakkımızda</a>
+                    <a class="text-sm font-medium  text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                        href="faaliyet.html">Faaliyet Alanları</a>
+                        <a class="text-sm font-medium  text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                        href="kariyer.html">Kariyer</a>
+                    <a class="text-sm font-medium text-gray-600 hover:text-primary transition-colors dark:text-gray-200 dark:hover:text-primary"
+                        href="team.html">Ekibimiz</a>
+                    <a class="text-sm font-medium text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                        href="iletisim.html">İletişim</a>
+                </nav>
+                <div class="flex items-center">
+
+                    <button id="menu-toggle" class="ml-4 md:hidden p-2 text-gray-600 dark:text-gray-300">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+<!-- Mobil Menü Overlay ve Panel -->
+    <div id="menu-overlay" class="fixed inset-0 bg-black/50 z-[60] hidden backdrop-blur-sm transition-opacity">
+    </div>
+    <div id="mobile-menu"
+        class="fixed top-0 right-0 h-full w-3/4 max-w-sm bg-white dark:bg-background-dark z-[70] shadow-2xl p-6 flex flex-col">
+        <div class="flex justify-between items-center mb-8">
+            <img src="logo.png.png" class="h-8" alt="Logo">
+            <button id="menu-close" class="p-2 text-gray-600 dark:text-gray-300">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <nav class="flex flex-col gap-4">
+            <a class="text-lg font-semibold border-b border-gray-100 dark:border-gray-800 pb-2 text-primary"
+                href="index.html">Anasayfa</a>
+            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
+                href="hakkimizda.html">Hakkımızda</a>
+            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
+                href="faaliyet.html">Faaliyet Alanları</a>
+                <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
+                href="kariyer.html">Kariyer</a>
+            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2 "
+                href="team.html">Ekibimiz</a>
+            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
+                href="iletisim.html">İletişim</a>
+        </nav>
+    </div>
+
+<!-- Main Content Area -->
+<div class="flex-1 w-full max-w-[1280px] mx-auto px-4 lg:px-10 py-8 lg:py-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+<!-- Left Column: Article Content (8 cols) -->
+<main class="lg:col-span-8 flex flex-col gap-8">
+<!-- Back Button -->
+<div>
+<button class="group flex items-center gap-2 text-text-main dark:text-white hover:text-primary transition-colors text-sm font-bold">
+<span class="material-symbols-outlined text-[20px] group-hover:-translate-x-1 transition-transform">arrow_back</span>
+<span>Geri Dön</span>
+</button>
+</div>
+<!-- Article Header -->
+<div class="flex flex-col gap-4">
+<h1 class="text-3xl lg:text-4xl font-bold tracking-tight text-text-main dark:text-white leading-tight">
+                        2024 Yılı Stratejik Büyüme Hedefleri ve Yeni Yatırım Planları
+                    </h1>
+<div class="flex items-center gap-4 text-sm text-text-secondary dark:text-gray-400">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>24 Ekim 2023</span>
+</div>
+<span class="size-1 rounded-full bg-gray-300 dark:bg-gray-600"></span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">campaign</span>
+<span>Kurumsal İletişim</span>
+</div>
+</div>
+</div>
+<!-- Featured Image -->
+<div class="w-full h-[300px] lg:h-[400px] rounded-xl overflow-hidden shadow-sm">
+<img alt="Modern skyscraper view from below representing corporate growth" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="Modern glass skyscraper looking up to the sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9ppqvRqtP7TPOwOJ3lusKjPZ9YkLQZDJIK_aHDhT7RGTSSU7oiKxaEvz818-20Wk0WzgBqwZ5dMQ_67iKh2B2hEq3CAfx0WOWb8EpE0KKbtB16SZZctC_8LcCnPVPSOUPr0LRprewTc8_nJrID3-6oJg8VU475JuVlXM3Pl4kr3InXrlMb-jQ0e53CfVwTYghaaomUCjr1lmTcFlTiyF_yUSW0mHaOSVCcfVL095UTADhguQRlwfPQ3se1D3vvTFnhr-oX0SFBVdA"/>
+</div>
+<!-- Article Body -->
+<article class="prose prose-lg dark:prose-invert max-w-none text-text-main dark:text-gray-200">
+<p class="text-lg leading-relaxed text-text-secondary dark:text-gray-300 mb-8 border-l-4 border-primary pl-4 italic">
+                        Şirketimiz, önümüzdeki yıl için belirlediği iddialı büyüme hedeflerini ve stratejik yol haritasını kamuoyu ile paylaşmaktan gurur duyar. Sürdürülebilirlik ve teknolojik dönüşüm odaklı yeni vizyonumuz çerçevesinde atılacak adımlar, sektördeki liderliğimizi pekiştirmeyi hedeflemektedir.
+                    </p>
+<h2 class="text-2xl font-bold mb-4 mt-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">trending_up</span>
+                        Sürdürülebilir Büyüme Vizyonu
+                    </h2>
+<p class="mb-6 leading-7">
+                        Yönetim Kurulumuzun onayı ile hayata geçirilen "Gelecek 2030" programı kapsamında, karbon ayak izimizi %40 oranında azaltmayı ve yenilenebilir enerji kaynaklarına yapılan yatırımları iki katına çıkarmayı taahhüt ediyoruz. Bu kapsamda, Ar-Ge departmanımızın bütçesinde %25'lik bir artış öngörülmüş olup, dijital altyapımızın modernizasyonu için uluslararası iş ortakları ile görüşmelere başlanmıştır.
+                    </p>
+<h2 class="text-2xl font-bold mb-4 mt-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">gavel</span>
+                        Yasal Düzenlemeler ve Uyum
+                    </h2>
+<p class="mb-4 leading-7">
+                        Yeni stratejik planımız, ulusal ve uluslararası mevzuatlara tam uyum çerçevesinde hazırlanmıştır. Özellikle aşağıdaki başlıklara azami hassasiyet gösterilmektedir:
+                    </p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-start gap-3">
+<span class="mt-1.5 size-2 rounded-full bg-primary flex-shrink-0"></span>
+<span><strong>Kişisel Verilerin Korunması (KVKK):</strong> Müşteri ve çalışan verilerinin güvenliği için yeni şifreleme protokolleri devreye alınacaktır.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-1.5 size-2 rounded-full bg-primary flex-shrink-0"></span>
+<span><strong>Sermaye Piyasası Mevzuatı:</strong> Yatırımcı ilişkileri süreçlerimizde şeffaflık ilkesi gereği raporlama standartları güncellenmiştir.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="mt-1.5 size-2 rounded-full bg-primary flex-shrink-0"></span>
+<span><strong>Çevresel Etki Değerlendirmesi:</strong> Tüm yeni projelerimizde "Yeşil Mutabakat" kriterlerine uygunluk ön koşul olarak aranacaktır.</span>
+</li>
+</ul>
+<p class="mb-6 leading-7">
+                        Tüm paydaşlarımızın desteği ve çalışanlarımızın özverisi ile bu hedeflere ulaşacağımıza olan inancımız tamdır. Süreçle ilgili gelişmeler, Kamuyu Aydınlatma Platformu (KAP) ve kurumsal web sitemiz üzerinden düzenli olarak paylaşılmaya devam edilecektir.
+                    </p>
+<div class="mt-12 pt-8 border-t border-[#f0f2f4] dark:border-gray-800">
+<div class="flex flex-col gap-1">
+<span class="font-bold text-lg text-text-main dark:text-white">Yönetim Kurulu Başkanlığı</span>
+<span class="text-text-secondary dark:text-gray-400 text-sm">Kurumsal İletişim Direktörlüğü</span>
+</div>
+<div class="mt-6 flex gap-4">
+<button class="flex items-center gap-2 px-4 py-2 bg-[#f0f2f4] dark:bg-gray-800 rounded-lg text-sm font-medium hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-[18px]">share</span>
+                                Paylaş
+                            </button>
+<button class="flex items-center gap-2 px-4 py-2 bg-[#f0f2f4] dark:bg-gray-800 rounded-lg text-sm font-medium hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-[18px]">print</span>
+                                Yazdır
+                            </button>
+</div>
+</div>
+</article>
+</main>
+<!-- Right Column: Sidebar (4 cols) -->
+<aside class="lg:col-span-4 flex flex-col gap-8">
+<!-- Related News Widget -->
+<div class="bg-white dark:bg-[#1A222C] rounded-xl border border-[#f0f2f4] dark:border-gray-800 p-6">
+<h3 class="text-lg font-bold mb-5 flex items-center gap-2 pb-3 border-b border-[#f0f2f4] dark:border-gray-800">
+<span class="material-symbols-outlined text-primary">newspaper</span>
+                        İlgili Haberler
+                    </h3>
+<div class="flex flex-col gap-5">
+<!-- Related Item 1 -->
+<a class="group flex gap-4 items-start" href="#">
+<div class="w-20 h-16 flex-shrink-0 rounded-lg overflow-hidden bg-gray-100">
+<img alt="Data charts showing financial growth" class="w-full h-full object-cover group-hover:scale-110 transition-transform" data-alt="Financial data charts on a screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDB4Nm8nGpA1sd9IQACaZe0eRIA1lHrJUEVri1Of4P-cNe8K8hci0YkLgsnKiSV6Gjr6bas82dlmBehNVZilVLxxPM3sW315dqknoxhV9d0ROaQVwsQ3Teyp1MckRiHkjF9ru30JPIEXG3MNSxtC0ATz3tgYa7jv7nbKUDjo2eULHzv1ZLsilpn6XoKmMMHHl00P7XsITQkkwkfX1gVrzWCwNef3M421rSTca99k3yHrCz4G6KcNsA3Q3eSaKbC32vdsGnVYH-C8ODy"/>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="text-sm font-bold leading-snug group-hover:text-primary transition-colors line-clamp-2">2023 3. Çeyrek Finansal Sonuçlar Açıklandı</h4>
+<span class="text-xs text-text-secondary dark:text-gray-500">15 Ekim 2023</span>
+</div>
+</a>
+<!-- Related Item 2 -->
+<a class="group flex gap-4 items-start" href="#">
+<div class="w-20 h-16 flex-shrink-0 rounded-lg overflow-hidden bg-gray-100">
+<img alt="Corporate meeting in a conference room" class="w-full h-full object-cover group-hover:scale-110 transition-transform" data-alt="People in a business meeting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzZNAwflBBzfVFyOoeWwuHK_PRj-uoHHe_4q7DFwQEb3mwwToE3R-biTuAQIVVt4i1gyYXPLamN73mGj5y_15D6I5ZohY7_U_WYAwJ_OxIXU4y9znQ3x_aSI3QwAL_qD3C6CjZcXykQIpPfPziOOts7Ni32SPUSj-wtYH2XH-HEb-wqfguLA3_rEPqeOk6a0KYmMrAzFIxJzwymV-3MDjoszv22obXFCab6CSZeHz64qwObD7MzrroIhDwlNsJ0745B0Fc1z_sHvgx"/>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="text-sm font-bold leading-snug group-hover:text-primary transition-colors line-clamp-2">Yeni İK Direktörü Ataması Hakkında</h4>
+<span class="text-xs text-text-secondary dark:text-gray-500">02 Eylül 2023</span>
+</div>
+</a>
+<!-- Related Item 3 -->
+<a class="group flex gap-4 items-start" href="#">
+<div class="w-20 h-16 flex-shrink-0 rounded-lg overflow-hidden bg-gray-100">
+<img alt="Green plant sprout representing sustainability" class="w-full h-full object-cover group-hover:scale-110 transition-transform" data-alt="Small plant growing representing sustainability" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0v8nuDpRLA8DNCfeEYwYWXcgaubkyNKgLBSs_vuqOeISoWLhv51bG2wG-DjUvDEeTzyMYSF4lhs5xh8LjQZBDrm5D5VVMeNHJwOM9kZsnfI3opoUpjujdrDTcQyo-SImJ-TMHBq-PYT79MvExB_HbZHs0xvTpP0I_y623UMTd_y6WQTSc2TP62P-0okjyjWzIj6HdNHNvMu_1dDilKRqKafIEb6WEkN0ByB6pOh3yfO87sumvKytLJFKL87LsYx_ZkS1YeZIDL-PA"/>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="text-sm font-bold leading-snug group-hover:text-primary transition-colors line-clamp-2">Sürdürülebilirlik Raporu Yayınlandı</h4>
+<span class="text-xs text-text-secondary dark:text-gray-500">12 Ağustos 2023</span>
+</div>
+</a>
+</div>
+</div>
+<!-- Categories Widget -->
+<div class="bg-white dark:bg-[#1A222C] rounded-xl border border-[#f0f2f4] dark:border-gray-800 p-6">
+<h3 class="text-lg font-bold mb-5 flex items-center gap-2 pb-3 border-b border-[#f0f2f4] dark:border-gray-800">
+<span class="material-symbols-outlined text-primary">category</span>
+                        Kategoriler
+                    </h3>
+<div class="flex flex-wrap gap-2">
+<a class="px-3 py-1.5 bg-[#f0f2f4] dark:bg-gray-800 text-text-main dark:text-gray-300 text-sm font-medium rounded-lg hover:bg-primary hover:text-white transition-all" href="#">Finans</a>
+<a class="px-3 py-1.5 bg-[#f0f2f4] dark:bg-gray-800 text-text-main dark:text-gray-300 text-sm font-medium rounded-lg hover:bg-primary hover:text-white transition-all" href="#">Teknoloji</a>
+<a class="px-3 py-1.5 bg-[#f0f2f4] dark:bg-gray-800 text-text-main dark:text-gray-300 text-sm font-medium rounded-lg hover:bg-primary hover:text-white transition-all" href="#">Sürdürülebilirlik</a>
+<a class="px-3 py-1.5 bg-[#f0f2f4] dark:bg-gray-800 text-text-main dark:text-gray-300 text-sm font-medium rounded-lg hover:bg-primary hover:text-white transition-all" href="#">İnsan Kaynakları</a>
+<a class="px-3 py-1.5 bg-[#f0f2f4] dark:bg-gray-800 text-text-main dark:text-gray-300 text-sm font-medium rounded-lg hover:bg-primary hover:text-white transition-all" href="#">Yatırımcı İlişkileri</a>
+<a class="px-3 py-1.5 bg-primary text-white text-sm font-medium rounded-lg shadow-sm" href="#">Kurumsal</a>
+</div>
+</div>
+<!-- Newsletter / Info Widget -->
+<div class="bg-gradient-to-br from-primary to-blue-600 rounded-xl p-6 text-white shadow-lg">
+<div class="size-10 rounded-full bg-white/20 flex items-center justify-center mb-4 backdrop-blur-sm">
+<span class="material-symbols-outlined text-2xl">mail</span>
+</div>
+<h3 class="text-lg font-bold mb-2">E-Bülten Üyeliği</h3>
+<p class="text-white/80 text-sm mb-4">Şirketimizden en son haberleri ve duyuruları almak için bültenimize abone olun.</p>
+<div class="flex flex-col gap-2">
+<input class="w-full rounded-lg px-4 py-2 text-sm text-text-main border-none focus:ring-2 focus:ring-white/50" placeholder="E-posta adresiniz" type="email"/>
+<button class="w-full bg-white text-primary font-bold py-2 rounded-lg text-sm hover:bg-gray-100 transition-colors">Abone Ol</button>
+</div>
+</div>
+</aside>
+</div>
+</div>
+<!-- Simple Footer -->
+<footer class="bg-white dark:bg-background-dark border-t border-gray-100 dark:border-gray-800 pt-16 pb-8 mt-auto">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="flex items-center justify-center size-6 rounded bg-pnone text-white">
+                            <img src="logo.png" class="max-w-[100px] ml-2">
+                        </div>
+
+                    </div>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">
+                        AFM, elektrikli araç teknolojileri ve yazılım çözümleri alanında yenilikçi projeler geliştiren
+                        bir teknoloji şirketidir.
+                    </p>
+                    <div class="flex gap-4 pt-2">
+                        <a class="text-gray-400 hover:text-primary transition-colors" href="www.binwat.com"><span
+                                class="material-symbols-outlined">public</span></a>
+                        <a class="text-gray-400 hover:text-primary transition-colors" href="www.binwat.com"><span
+                                class="material-symbols-outlined">alternate_email</span></a>
+                        <a class="text-gray-400 hover:text-primary transition-colors" href="www.binwat.com"><span
+                                class="material-symbols-outlined">rss_feed</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-bold text-[#111318] dark:text-white mb-4">Hızlı Erişim</h3>
+                    <ul class="space-y-3">
+                        <li><a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"
+                                href="index.html">Anasayfa</a></li>
+                        <li><a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"
+                                href="hakkimizda.html">Hakkımızda</a></li>
+                        <li><a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"
+                                href="faaliyet.html">Faaliyet Alanları</a></li>
+                        <li><a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"
+                                href="iletisim.html">İletişim</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-[#111318] dark:text-white mb-4">İletişim</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary text-sm mt-0.5">location_on</span>
+                            <span class="text-sm text-gray-600 dark:text-gray-400">Altınşehir Kaya Sokak No:4<br />34300
+                                Ümraniye/İstanbul</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-sm">call</span>
+                            <span class="text-sm text-gray-600 dark:text-gray-400">0850 307 9394</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-sm">mail</span>
+                            <span class="text-sm text-gray-600 dark:text-gray-400">info@afm.com.tr</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-[#111318] dark:text-white mb-4">Bülten Aboneliği</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">Gelişmelerden haberdar olmak için
+                        e-bültenimize kaydolun.</p>
+                    <form class="flex gap-2">
+                        <input
+                            class="flex-1 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
+                            placeholder="E-posta adresiniz" type="email" />
+                        <button class="bg-primary text-white p-2 rounded-lg hover:bg-blue-700 transition-colors"
+                            type="button">
+                            <span class="material-symbols-outlined text-[20px]">send</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div
+                class="border-t border-gray-200 dark:border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-gray-500 dark:text-gray-400">© 2023 AFM Teknoloji A.Ş. Tüm hakları saklıdır.</p>
+                <div class="flex gap-6">
+                    <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">Gizlilik
+                        Politikası</a>
+                    <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">Kullanım
+                        Koşulları</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const menuClose = document.getElementById('menu-close');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuOverlay = document.getElementById('menu-overlay');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('active');
+            menuOverlay.classList.toggle('hidden');
+            document.body.classList.toggle('overflow-hidden');
+        }
+
+        menuToggle.addEventListener('click', toggleMenu);
+        menuClose.addEventListener('click', toggleMenu);
+        menuOverlay.addEventListener('click', toggleMenu);
+    </script>
+</body></html>

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>AFM İletişim - Contact Us</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Theme Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b6cee",
+                        "primary-dark": "#1a4fb0",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1a2230",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+
+          <style>
+        /* Mobil menü geçiş animasyonu için yardımcı sınıflar */
+        #mobile-menu {
+            transition: transform 0.3s ease-in-out;
+            transform: translateX(100%);
+        }
+
+        #mobile-menu.active {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-[#111318] dark:text-gray-100 font-display transition-colors duration-200">
+    <!-- Header -->
+     <!-- HEADER -->
+    <header
+        class="sticky top-0 z-50 w-full bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-100 dark:border-gray-800">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex h-16 items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <div class="flex items-center justify-center size-14 rounded bg-none text-white">
+                            <img src="logo.png.png" class="max-w-[100px]">
+                       
+                    </div>
+                </div>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-medium text-gray-600  hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                        href="index.html">Anasayfa</a>
+                    <a class="text-sm font-medium text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                        href="hakkimizda.html">Hakkımızda</a>
+                    <a class="text-sm font-medium  text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                        href="faaliyet.html">Faaliyet Alanları</a>
+                        <a class="text-sm font-medium  text-gray-600 hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                        href="kariyer.html">Kariyer</a>
+                    <a class="text-sm font-medium text-gray-600 hover:text-primary transition-colors dark:text-gray-200 dark:hover:text-primary"
+                        href="team.html">Ekibimiz</a>
+                    <a class="text-sm font-semibold text-[#111318] hover:text-primary transition-colors dark:text-gray-400 dark:hover:text-primary"
+                        href="iletisim.html">İletişim</a>
+                </nav>
+                <div class="flex items-center">
+
+                    <button id="menu-toggle" class="ml-4 md:hidden p-2 text-gray-600 dark:text-gray-300">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobil Menü Overlay ve Panel -->
+    <div id="menu-overlay" class="fixed inset-0 bg-black/50 z-[60] hidden backdrop-blur-sm transition-opacity">
+    </div>
+    <div id="mobile-menu"
+        class="fixed top-0 right-0 h-full w-3/4 max-w-sm bg-white dark:bg-background-dark z-[70] shadow-2xl p-6 flex flex-col">
+        <div class="flex justify-between items-center mb-8">
+            <img src="logo.png.png" class="h-8" alt="Logo">
+            <button id="menu-close" class="p-2 text-gray-600 dark:text-gray-300">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <nav class="flex flex-col gap-4">
+            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2 "
+                href="index.html">Anasayfa</a>
+            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
+                href="hakkimizda.html">Hakkımızda</a>
+            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
+                href="faaliyet.html">Faaliyet Alanları</a>
+                <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2"
+                href="kariyer.html">Kariyer</a>
+            <a class="text-lg font-medium border-b border-gray-100 dark:border-gray-800 pb-2 "
+                href="team.html">Ekibimiz</a>
+            <a class="text-lg font-semibold border-b border-gray-100 dark:border-gray-800 pb-2 text-primary"
+                href="iletisim.html">İletişim</a>
+        </nav>
+    </div>
+    <main class="flex flex-col min-h-screen">
+        <div class="layout-container flex h-full grow flex-col">
+            <div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center py-10">
+                <div class="layout-content-container flex flex-col max-w-[1200px] flex-1">
+                    <!-- Page Heading -->
+                    <div class="flex flex-wrap justify-between gap-3 p-4 mb-8">
+                        <div class="flex min-w-72 flex-col gap-3">
+                            <p
+                                class="text-[#111318] dark:text-white text-3xl lg:text-4xl font-black leading-tight tracking-[-0.033em]">
+                                Bize Ulaşın</p>
+                            <p class="text-[#616f89] dark:text-gray-400 text-md md:text-lg font-normal leading-normal max-w-2xl">
+                                Mobilite ve yazılımın geleceğine ulaşmak. Sorularınızı yanıtlamak ve AFM'nin işinizi
+                                nasıl ileriye taşıyabileceğini tartışmak için buradayız.</p>
+                        </div>
+                    </div>
+                    <!-- Main Split Layout -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 px-4">
+                        <!-- Left Column: Info & Map -->
+                        <div class="flex flex-col gap-8">
+                            <!-- Headquarters Section -->
+                            <div>
+                                <h3
+                                    class="text-[#111318] dark:text-white tracking-tight text-2xl font-bold leading-tight text-left pb-6">
+                                    Genel Merkez</h3>
+                                <div class="flex flex-col gap-4">
+                                    <!-- Address Item -->
+                                    <div
+                                        class="flex items-start gap-4 bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 transition-transform hover:-translate-y-1 duration-300">
+                                        <div
+                                            class="text-[#111318] dark:text-white flex items-center justify-center rounded-lg bg-[#f0f2f4] dark:bg-gray-700 shrink-0 size-12">
+                                            <span class="material-symbols-outlined">location_on</span>
+                                        </div>
+                                        <div class="flex flex-col justify-center pt-1">
+                                            <p
+                                                class="text-[#111318] dark:text-white text-base font-bold leading-normal">
+                                                Ümraniye, Istanbul</p>
+                                            <p
+                                                class="text-[#616f89] dark:text-gray-400 text-sm font-normal leading-normal">
+                                                AFM Genel Merkez<br />Altınşehir Mahallesi, Kaya Sokak No:4</p>
+                                        </div>
+                                    </div>
+                                    <!-- Phone Item -->
+                                    <div
+                                        class="flex items-center gap-4 bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 transition-transform hover:-translate-y-1 duration-300">
+                                        <div
+                                            class="text-[#111318] dark:text-white flex items-center justify-center rounded-lg bg-[#f0f2f4] dark:bg-gray-700 shrink-0 size-12">
+                                            <span class="material-symbols-outlined">call</span>
+                                        </div>
+                                        <div class="flex flex-col justify-center">
+                                            <p
+                                                class="text-[#111318] dark:text-white text-base font-bold leading-normal">
+                                                0850 307 9394</p>
+                                            <p
+                                                class="text-[#616f89] dark:text-gray-400 text-sm font-normal leading-normal">
+                                                Pazartesi-Cumartesi 9:00-19:00</p>
+                                        </div>
+                                    </div>
+                                    <!-- Email Item -->
+                                    <div
+                                        class="flex items-center gap-4 bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 transition-transform hover:-translate-y-1 duration-300">
+                                        <div
+                                            class="text-[#111318] dark:text-white flex items-center justify-center rounded-lg bg-[#f0f2f4] dark:bg-gray-700 shrink-0 size-12">
+                                            <span class="material-symbols-outlined">mail</span>
+                                        </div>
+                                        <div class="flex flex-col justify-center">
+                                            <p
+                                                class="text-[#111318] dark:text-white text-base font-bold leading-normal">
+                                                info@afm-mobility.com</p>
+                                            <p
+                                                class="text-[#616f89] dark:text-gray-400 text-sm font-normal leading-normal">
+                                                Genel sorular için</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Map Link -->
+                            <a class="group relative block w-full h-64 overflow-hidden rounded-2xl shadow-md border border-gray-200 dark:border-gray-700"
+                                href="https://share.google/VsCut4jNkKuZQM94Q" target="_blank">
+                                <img alt="Map showing location in Istanbul city center with modern buildings"
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80 group-hover:opacity-100"
+                                    data-location="Istanbul" src="plazafoto.png" />
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6">
+                                    <div class="flex items-center gap-2 text-white">
+                                        <span class="material-symbols-outlined text-primary">map</span>
+                                        <span class="font-bold">Open in Google Maps</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- Right Column: Form -->
+                        <div
+                            class="bg-surface-light dark:bg-surface-dark p-8 rounded-2xl border border-gray-200 dark:border-gray-800 shadow-lg">
+                            <h3 class="text-[#111318] dark:text-white text-2xl font-bold leading-tight mb-6">Bize mesaj
+                                gönderin</h3>
+                            <form class="flex flex-col gap-6">
+                                <div class="flex flex-col gap-2">
+                                    <label class="text-[#111318] dark:text-gray-300 text-sm font-medium" for="name">Ad
+                                        Soyad</label>
+                                    <div class="relative">
+                                        <input
+                                            class="w-full rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 px-4 py-3 text-sm text-[#111318] dark:text-white placeholder-gray-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all"
+                                            id="name" placeholder="Adınızı Giriniz" type="text" />
+                                    </div>
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <label class="text-[#111318] dark:text-gray-300 text-sm font-medium"
+                                        for="email">E-Mail</label>
+                                    <div class="relative">
+                                        <input
+                                            class="w-full rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 px-4 py-3 text-sm text-[#111318] dark:text-white placeholder-gray-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all"
+                                            id="email" placeholder="afm@afmcommerce.com" type="email" />
+                                    </div>
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <label class="text-[#111318] dark:text-gray-300 text-sm font-medium"
+                                        for="subject">Konu</label>
+                                    <div class="relative">
+                                        <select
+                                            class="w-full rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 px-4 py-3 text-sm text-[#111318] dark:text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all appearance-none"
+                                            id="subject">
+                                            <option>Genel Soru</option>
+                                            <option>Yazılım Çözümleri</option>
+                                            <option>E-Bike Çözümleri</option>
+                                            <option>Yönetim</option>
+                                        </select>
+                                        <div class="absolute right-4 top-3 pointer-events-none text-gray-500">
+                                            <span class="material-symbols-outlined text-sm">expand_more</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <label class="text-[#111318] dark:text-gray-300 text-sm font-medium"
+                                        for="message">Mesaj</label>
+                                    <textarea
+                                        class="w-full rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 px-4 py-3 text-sm text-[#111318] dark:text-white placeholder-gray-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all resize-none"
+                                        id="message" placeholder="Size Nasıl Yardımcı Olabiliriz?" rows="5"></textarea>
+                                </div>
+                                <button
+                                    class="mt-2 flex w-full cursor-pointer items-center justify-center rounded-lg bg-primary hover:bg-primary-dark py-3 px-4 text-white font-bold text-sm transition-colors shadow-lg shadow-primary/30"
+                                    type="button">
+                                    Mesajı Gönder
+                                </button>
+                                <p class="text-xs text-center text-gray-500 dark:text-gray-400 mt-2">
+                                    Bu mesajı göndererek, <a class="underline hover:text-primary" href="#">Gizlilik
+                                        Politikamızı </a> kabul etmiş olursunuz.
+                                </p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+   <footer class="bg-white dark:bg-background-dark border-t border-gray-100 dark:border-gray-800 pt-16 pb-8 mt-auto">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="flex items-center justify-center size-6 rounded bg-pnone text-white">
+                            <img src="logo.png" class="max-w-[100px] ml-2">
+                        </div>
+
+                    </div>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">
+                        AFM, elektrikli araç teknolojileri ve yazılım çözümleri alanında yenilikçi projeler geliştiren
+                        bir teknoloji şirketidir.
+                    </p>
+                    <div class="flex gap-4 pt-2">
+                        <a class="text-gray-400 hover:text-primary transition-colors" href="www.binwat.com"><span
+                                class="material-symbols-outlined">public</span></a>
+                        <a class="text-gray-400 hover:text-primary transition-colors" href="www.binwat.com"><span
+                                class="material-symbols-outlined">alternate_email</span></a>
+                        <a class="text-gray-400 hover:text-primary transition-colors" href="www.binwat.com"><span
+                                class="material-symbols-outlined">rss_feed</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-bold text-[#111318] dark:text-white mb-4">Hızlı Erişim</h3>
+                    <ul class="space-y-3">
+                        <li><a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"
+                                href="index.html">Anasayfa</a></li>
+                        <li><a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"
+                                href="hakkimizda.html">Hakkımızda</a></li>
+                        <li><a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"
+                                href="faaliyet.html">Faaliyet Alanları</a></li>
+                        <li><a class="text-sm text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"
+                                href="iletisim.html">İletişim</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-[#111318] dark:text-white mb-4">İletişim</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary text-sm mt-0.5">location_on</span>
+                            <span class="text-sm text-gray-600 dark:text-gray-400">Altınşehir Kaya Sokak No:4<br />34300
+                                Ümraniye/İstanbul</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-sm">call</span>
+                            <span class="text-sm text-gray-600 dark:text-gray-400">0850 307 9394</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary text-sm">mail</span>
+                            <span class="text-sm text-gray-600 dark:text-gray-400">info@afm.com.tr</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-[#111318] dark:text-white mb-4">Bülten Aboneliği</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">Gelişmelerden haberdar olmak için
+                        e-bültenimize kaydolun.</p>
+                    <form class="flex gap-2">
+                        <input
+                            class="flex-1 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
+                            placeholder="E-posta adresiniz" type="email" />
+                        <button class="bg-primary text-white p-2 rounded-lg hover:bg-blue-700 transition-colors"
+                            type="button">
+                            <span class="material-symbols-outlined text-[20px]">send</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div
+                class="border-t border-gray-200 dark:border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-gray-500 dark:text-gray-400">© 2023 AFM Teknoloji A.Ş. Tüm hakları saklıdır.</p>
+                <div class="flex gap-6">
+                    <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">Gizlilik
+                        Politikası</a>
+                    <a class="text-sm text-gray-500 hover:text-primary transition-colors" href="#">Kullanım
+                        Koşulları</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const menuClose = document.getElementById('menu-close');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuOverlay = document.getElementById('menu-overlay');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('active');
+            menuOverlay.classList.toggle('hidden');
+            document.body.classList.toggle('overflow-hidden');
+        }
+
+        menuToggle.addEventListener('click', toggleMenu);
+        menuClose.addEventListener('click', toggleMenu);
+        menuOverlay.addEventListener('click', toggleMenu);
+    </script>
+ 
+</body>
+
+</html>
